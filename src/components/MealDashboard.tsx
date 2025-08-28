@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useActionState } from 'react';
 import type { Hotel, MealLog, Day } from '@/types';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -12,7 +12,6 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Days } from '@/types';
-import { useFormState } from 'react-dom';
 import { getMealSuggestion, type SuggestionState } from '@/app/actions';
 import { Textarea } from '@/components/ui/textarea';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
@@ -103,7 +102,7 @@ export function MealDashboard() {
   }, [mealLogs]);
 
   const initialState: SuggestionState = {};
-  const [state, formAction] = useFormState(getMealSuggestion, initialState);
+  const [state, formAction] = useActionState(getMealSuggestion, initialState);
 
   return (
     <main className="container mx-auto p-4 md:p-8">
