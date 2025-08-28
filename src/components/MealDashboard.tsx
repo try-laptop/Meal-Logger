@@ -66,6 +66,11 @@ export function MealDashboard() {
 
   const mealLogForm = useForm<z.infer<typeof mealLogSchema>>({
     resolver: zodResolver(mealLogSchema),
+    defaultValues: {
+      hotelName: '',
+      day: 'Monday',
+      meal: '',
+    },
   });
 
   function addHotel(data: z.infer<typeof hotelSchema>) {
