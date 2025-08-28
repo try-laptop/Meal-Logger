@@ -35,14 +35,7 @@ const initialHotels: Hotel[] = [
 ];
 
 const initialMealLogs: MealLog[] = [
-  { hotelName: 'Hotel Alpha', day: 'Monday', meal: 'Pasta with Red Sauce' },
-  { hotelName: 'Hotel Beta', day: 'Monday', meal: 'Chicken Curry with Rice' },
-  { hotelName: 'Hotel Alpha', day: 'Tuesday', meal: 'Vegetable Stir-fry' },
-  { hotelName: 'Hotel Beta', day: 'Tuesday', meal: 'Fish and Chips' },
-  { hotelName: 'Hotel Alpha', day: 'Wednesday', meal: 'Burger and Fries' },
-  { hotelName: 'Hotel Beta', day: 'Wednesday', meal: 'Lentil Soup and Bread' },
-  { hotelName: 'Hotel Alpha', day: 'Thursday', meal: 'Pizza' },
-  { hotelName: 'Hotel Beta', day: 'Thursday', meal: 'Tacos' },
+
 ];
 
 export function MealDashboard() {
